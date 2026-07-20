@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Leo </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="dot"></span>
+      leo.portfolio
+    </a>
+    <ul class="nav-links" id="navLinks">    
+      <li><a href="#home"><span class="index">01</span> Home</a></li>
+      <li><a href="#about"><span class="index">02</span> About</a></li>
+      <li><a href="#projects"><span class="index">03</span> Projects</a></li>
+      <li><a href="#certifications"><span class="index">04</span> Certifications</a></li>
+      <li><a href="#skills"><span class="index">05</span> Skills</a></li>
+      <li><a href="#contact"><span class="index">06</span> Contact</a></li>
+    </ul>
+    <div style="display:flex;gap:1rem;align-items:center;">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-eyebrow reveal">
+      <span>Creative Designer & Digital Maker</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line reveal"><span>Crafting</span></span>
+      <span class="line reveal reveal-delay-1"><span class="highlight">digital</span> experiences</span>
+      <span class="line reveal reveal-delay-2"><span class="outline-text">that matter.</span></span>
+    </h1>
+
+    <p class="hero-subtitle reveal reveal-delay-3">
+      I create polished digital experiences for brands, websites, and creative ideas. I’m always happy to collaborate on something thoughtful and beautiful.
+    </p>
+
+    <div class="hero-cta-group reveal reveal-delay-4">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-inner">
+      <span class="marquee-item">Figma <span class="sep"></span> Canva <span class="sep"></span> Photoshop <span class="sep"></span> Claude Code <span class="sep"></span> Branding <span class="sep"></span> Web Design <span class="sep"></span> Social Media <span class="sep"></span> Content</span>
+      <span class="marquee-item">Figma <span class="sep"></span> Canva <span class="sep"></span> Photoshop <span class="sep"></span> Claude Code <span class="sep"></span> Branding <span class="sep"></span> Web Design <span class="sep"></span> Social Media <span class="sep"></span> Content</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <span class="section-label reveal">About Me</span>
+    <h2 class="section-title reveal reveal-delay-1">A creative mind<br>who designs. A designer<br>who brings ideas to <span style="color:var(--accent)">life.</span></h2>
+
+    <div class="about-grid">
+      <div class="about-image-container reveal reveal-delay-2">
+        <img src="leonawung.png" alt="Profile" class="about-image" />
+        
+      </div>
+
+      <div class="about-text">
+        <p class="reveal reveal-delay-2">
+          I'm a <strong>creative designer</strong> who loves turning ideas into clear, beautiful digital experiences. I enjoy making things that feel polished, thoughtful, and easy to use.
+        </p>
+        <p class="reveal reveal-delay-3">
+          My approach combines <strong>clean visuals</strong> with smart structure and a strong sense of purpose. I believe the best work feels simple, memorable, and meaningful.
+        </p>
+        <p class="reveal reveal-delay-4">
+          When I'm not creating, you'll find me exploring new ideas, refining visuals, or working on projects that make a real impact.
+        </p>
+
+        
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <span class="section-label reveal">Selected Work</span>
+    <h2 class="section-title reveal reveal-delay-1">Projects that<br>define the <span style="color:var(--accent)">craft.</span></h2>
+
+  
+
+      <div class="project-card reveal reveal-delay-1" data-image="project1.png" data-title="Clinic System">
+        <div class="project-thumb">
+          <img src="project1.png" alt="Clinic system preview" />
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">System</span>
+            <span class="project-tag">Healthcare</span>
+          </div>
+          <h3 class="project-name">Clinic System</h3>
+          <p class="project-desc">A practical clinic management concept designed to organize records, scheduling, and patient flow in a simple, modern way.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2" data-image="project2.png" data-title="Mangrove Monitoring System">
+        <div class="project-thumb">
+          <img src="project2.png" alt="Mangrove monitoring system preview" />
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">Environment</span>
+            <span class="project-tag">Monitoring</span>
+          </div>
+          <h3 class="project-name">Mangrove Monitoring System</h3>
+          <p class="project-desc">A monitoring-focused concept designed to track mangrove conditions, support environmental awareness, and present data in a clear, useful way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <span class="section-label reveal">Certifications</span>
+    
+
+    <div class="certifications-layout cert-gallery">
+      <div class="cert-card reveal reveal-delay-3" data-image="ethicalhacker.png" data-title="Ethical Hacker Certificate">
+        <div class="cert-thumb">
+          <img src="ethicalhacker.png" alt="Ethical Hacker Certificate" />
+        </div>
+        <div class="cert-body">
+          <h3>Ethical Hacker</h3>
+          <p>A certificate showing my completion of ethical hacking training.</p>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-4" data-image="ojtcert.png" data-title="On-the-Job Training Certificate">
+        <div class="cert-thumb">
+          <img src="ojtcert.png" alt="On-the-Job Training Certificate" />
+        </div>
+        <div class="cert-body">
+          <h3>OJT Certificate</h3>
+          <p>A certificate from my on-the-job training experience.</p>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-5" data-image="packettracer.png" data-title="Packet Tracer Certificate">
+        <div class="cert-thumb">
+          <img src="packettracer.png" alt="Packet Tracer Certificate" />
+        </div>
+        <div class="cert-body">
+          <h3>Packet Tracer</h3>
+          <p>A certificate for network simulation work with Packet Tracer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="image-modal" id="imageModal" aria-hidden="true">
+    <div class="image-modal-backdrop"></div>
+    <div class="image-modal-content">
+      <button class="image-modal-close" id="imageModalClose" aria-label="Close preview">×</button>
+      <img id="imageModalImage" src="" alt="Project preview" />
+      <div class="image-modal-caption" id="imageModalCaption"></div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <span class="section-label reveal">Tools I Use</span>
+    <h2 class="section-title reveal reveal-delay-1">The tools I use to make ideas feel <span style="color:var(--accent)">real.</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-item reveal">
+       
+        <div class="skill-name">Figma</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--level: 100;"></div></div>
+        <div class="skill-level">Favorite</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-1">
+        
+        <div class="skill-name">Canva</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--level: 100;"></div></div>
+        <div class="skill-level">Favorite</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-2">
+        
+        <div class="skill-name">Photoshop</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--level: 100;"></div></div>
+        <div class="skill-level">Strong</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-3">
+        
+        <div class="skill-name">Claude Code</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--level: 100;"></div></div>
+        <div class="skill-level">Helpful</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <span class="section-label reveal">Get In Touch</span>
+    <h2 class="section-title reveal reveal-delay-1">Let's build<br>something <span style="color:var(--accent)">great.</span></h2>
+
+    <div class="contact-layout">
+      <div>
+        <p class="contact-big-text reveal reveal-delay-2">
+          Have a project in mind? <span class="accent">Let's talk.</span>
+        </p>
+
+        <div class="contact-info">
+          <div class="contact-item reveal reveal-delay-3">
+            <div class="contact-item-icon">@</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              leo.andujar0515@gmail.com
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-3">
+            <div class="contact-item-icon">&#9742;</div>
+            <div class="contact-item-text">
+              <strong>Phone</strong>
+              +63 9063 175 889
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-4">
+            <div class="contact-item-icon">&#9873;</div>
+            <div class="contact-item-text">
+              <strong>Location</strong>
+              Kinamayan Santo Tomas Davao Del Norte
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal reveal-delay-2" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="john@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span>&copy; 2026 leo.portfolio. Crafted with precision.</span>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
